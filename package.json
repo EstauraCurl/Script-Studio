@@ -1,0 +1,33 @@
+{
+  "name": "cartoon-short-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vertical 2D-in-3D cartoon short engine and preview player",
+  "scripts": {
+    "build": "node scripts/prepare-web.mjs && vite build",
+    "dev": "tsx server.ts",
+    "start": "tsx server.ts",
+    "lint": "node scripts/lint.mjs && tsc --noEmit",
+    "test": "npx --yes tsx --test src/lib/directorEngine.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "express": "^5.3.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "three": "0.160.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  },
+  "devDependencies": {}
+}

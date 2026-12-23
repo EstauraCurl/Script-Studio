@@ -813,3 +813,95 @@ export const fxExclaim = (p, f, text = "!") => {
   g.fillStyle = "#ff4d4d"; g.fillText(text, 220, 220);
   g.restore();
 };
+
+export const headCenter = (seed = 3) => {
+  const H = headBlob(seed, 118, 0), HH = 2 * H.b;
+  return 975 - (1.38 + 1.08) * HH - H.b;
+};
+
+export const helmetCard = (p, seed = 3, old = true) => {
+  const H = headBlob(seed, 118, 0), W = 2 * H.a, u = W / 100;
+  const light = rad(-120), thick = thickAngle(light), ow = 5 * u, cx = 300, hc = 560;
+  galea(p, H, cx, hc, light, thick, ow, old, u);
+  cheeks(p, H, cx, hc, light, ow, old, u);
+};
+
+export const fxLeaf = (p, col = "#d9822b") => {
+  const cx = 300, cy = 500;
+  const pts = [
+    [cx - 170, cy + 10],
+    [cx - 80, cy - 85],
+    [cx + 65, cy - 72],
+    [cx + 185, cy - 8],
+    [cx + 68, cy + 76],
+    [cx - 75, cy + 88],
+  ];
+  p.poly(pts, col, 14);
+  p.stroke([[cx - 210, cy + 28], [cx + 150, cy - 6]], 10, INK);
+  p.stroke([[cx - 35, cy + 12], [cx + 12, cy - 44]], 7, INK);
+  p.stroke([[cx + 20, cy + 6], [cx + 72, cy + 48]], 7, INK);
+};
+
+export const fxDust = (p, k, col = "#f2d6b4") => {
+  const t = clamp(k, 0, 1);
+  const alpha = Math.max(0, 1 - t * 0.85);
+  const g = p.g;
+  g.save();
+  g.globalAlpha = alpha;
+  const puffs = [
+    [-120, 620, 115],
+    [10, 560, 155],
+    [135, 635, 110],
+    [-65, 470, 125],
+    [75, 480, 120],
+  ];
+  for (let i = 0; i < puffs.length; i++) {
+    const [dx, y0, r0] = puffs[i];
+    const spread = 1 + t * 0.9;
+    const x = 300 + dx * spread;
+    const y = y0 - t * (260 + i * 28);
+    const r = r0 * (0.45 + t * 0.85);
+    p.ell(x, y, r, r * 0.82, col, 0);
+  }
+  g.restore();
+};
+
+export const fxZ = (p, t) => {
+  const g = p.g;
+  g.save();
+  g.font = "900 96px 'DejaVu Sans',sans-serif";
+  g.textAlign = "center";
+  g.textBaseline = "middle";
+  for (let i = 0; i < 3; i++) {
+    const u = (t + i / 3) % 1;
+    const x = 180 + u * 230;
+    const y = 760 - u * 540;
+    const s = 0.55 + u * 0.72;
+    g.save();
+    g.translate(x, y);
+    g.scale(s, s);
+    g.globalAlpha = Math.sin(u * Math.PI);
+    g.lineWidth = 14;
+    g.strokeStyle = INK;
+    g.strokeText("Z", 0, 0);
+    g.fillStyle = "#fff8dc";
+    g.fillText("Z", 0, 0);
+    g.restore();
+  }
+  g.restore();
+};
+
+export const fxDrip = (p) => {
+  const cx = 300, cy = 500;
+  const pts = [
+    [cx, cy - 170],
+    [cx + 95, cy + 25],
+    [cx + 68, cy + 125],
+    [cx, cy + 160],
+    [cx - 68, cy + 125],
+    [cx - 95, cy + 25],
+  ];
+  p.poly(pts, "#8fd6ff", 16);
+  p.dot(cx - 28, cy + 32, 22, "#ffffff");
+};
+
