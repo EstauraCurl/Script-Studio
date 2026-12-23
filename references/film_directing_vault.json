@@ -1,0 +1,586 @@
+[
+  {
+    "id": "dir_3layer_depth",
+    "category": "directing_concepts",
+    "title": "3-Layer Depth Composition (BG / MG / FG) for Vertical 9:16",
+    "tags": [
+      "composition",
+      "depth",
+      "framing",
+      "foreground",
+      "midground",
+      "background",
+      "vertical",
+      "9:16"
+    ],
+    "text": "Every animated shot reads twice as cinematic when staged across three clear depth planes: Background (makeSkyBackdrop gradient dome, moon/sun, skyline or back wall), Midground (main 3D stage, hero props, and 2D characters standing on grounded planes), and Foreground (framing elements like a rearview mirror, table edge, passing streetlamp posts, atmospheric particles). Never flatten all elements onto a single Z plane.",
+    "engine_presets": [
+      "makeSkyBackdrop",
+      "makeOutdoorStage",
+      "makeRoom",
+      "makeParticles"
+    ]
+  },
+  {
+    "id": "dir_shot_scale_rhythm",
+    "category": "directing_concepts",
+    "title": "Shot-Scale Rhythm & Visual Contrast",
+    "tags": [
+      "editing",
+      "pacing",
+      "camera",
+      "wide",
+      "medium",
+      "closeup",
+      "insert",
+      "rhythm",
+      "director"
+    ],
+    "text": "Avoid stacking three static medium shots in a row. Alternate shot scales on every narrative beat: Establishing Wide (orient location and mood) -> Medium Two-Shot (character interaction and dialogue) -> Close-Up Reaction or Prop Insert (peso coin, rearview mirror, alarm console, pandesal bag) -> Dynamic Push-In or Pull-Back -> Payoff Wide. Scale changes keep mobile viewers hooked every 2 to 4 seconds.",
+    "engine_presets": [
+      "makeRearviewMirror3D",
+      "makePesoCoin3D",
+      "makePandesalBag3D",
+      "makeBalanceScale3D"
+    ]
+  },
+  {
+    "id": "dir_180_eyeline",
+    "category": "directing_concepts",
+    "title": "180-Degree Rule & Eyeline Continuity",
+    "tags": [
+      "continuity",
+      "eyeline",
+      "blocking",
+      "facing",
+      "two-shot",
+      "dialogue",
+      "director"
+    ],
+    "text": "Keep Character A on screen-left facing right (facing: 1) and Character B on screen-right facing left (facing: -1) throughout a conversation scene. Never flip character sides mid-exchange unless a clear camera move or wide establishing cut motivates the swap. Keep the center acting corridor clear of tall props so faces and lip-synced mouths remain unobstructed.",
+    "engine_presets": [
+      "romanFront"
+    ]
+  },
+  {
+    "id": "dir_push_pull_tension",
+    "category": "directing_concepts",
+    "title": "Push-In Tension vs. Pull-Back Reveal",
+    "tags": [
+      "camera",
+      "dolly",
+      "push-in",
+      "pull-back",
+      "reveal",
+      "tension",
+      "suspense",
+      "comedy"
+    ],
+    "text": "Use a slow camera push-in during mounting realization, dread, or a punchline build-up (verifying stationary foreground characters stay inside the final 9:16 frustum). Use a crisp pull-back reveal to expose ironic scale or hidden context—such as pulling back from a smug driver to show an eerily empty jeepney cabin or a giant looming planet.",
+    "engine_presets": [
+      "clampFrustum",
+      "safeSway"
+    ]
+  },
+  {
+    "id": "dir_object_bridge_cut",
+    "category": "directing_concepts",
+    "title": "Prop Match-Cut & Visual Object Bridge",
+    "tags": [
+      "transition",
+      "match-cut",
+      "prop",
+      "montage",
+      "editing",
+      "film"
+    ],
+    "text": "Bridge two different locations seamlessly by anchoring the eye on a spinning or centered hero object: spin a 3D ₱20 coin from a student's hand into a full-screen 1968 date reveal, or match a spinning 4-sided LB/N unit block from Mission Control into an orbital spacecraft trajectory. Always use 4-sided or double-sided textured props so spinning objects never turn blank.",
+    "engine_presets": [
+      "makePesoCoin3D",
+      "makeUnitBlock3D",
+      "propAnim"
+    ]
+  },
+  {
+    "id": "dir_silhouette_rim",
+    "category": "directing_concepts",
+    "title": "High-Contrast Silhouette & Rim-Light Separation",
+    "tags": [
+      "lighting",
+      "silhouette",
+      "horror",
+      "mystery",
+      "night",
+      "contrast",
+      "rim-light"
+    ],
+    "text": "In night or mystery scenes, never crush the frame into unreadable black. Pair deep indigo-cyan mist (BIOME_LIGHTS.phNight, hemi >= 1.55) with warm sodium-vapor key lights and bright rim highlights or glowing eyes (shadowGuard, jeepDriver with glowEyes). Characters and props must pop cleanly on dim phone screens.",
+    "engine_presets": [
+      "phNight",
+      "shadowGuard",
+      "jeepDriver"
+    ]
+  },
+  {
+    "id": "dir_deadpan_irony",
+    "category": "directing_concepts",
+    "title": "Visual Irony & Deadpan Reaction Timing",
+    "tags": [
+      "comedy",
+      "timing",
+      "reaction",
+      "irony",
+      "deadpan",
+      "acting",
+      "expression"
+    ],
+    "text": "Let the visual contradict the dialogue for instant comedic payoff. Hold a 0.6s silent reaction beat (deadpan, worried, or shock expression with facepalm or shrug pose and fxSweat card) right after a twist line before cutting. Characters act silently during narrator lines and lip-sync strictly on their own dialogue.",
+    "engine_presets": [
+      "fxSweat",
+      "fxExclaim",
+      "fxLightbulb",
+      "romanFront"
+    ]
+  },
+  {
+    "id": "dir_parallax_motion",
+    "category": "directing_concepts",
+    "title": "Scrolling Parallax & Atmospheric Motion",
+    "tags": [
+      "motion",
+      "parallax",
+      "particles",
+      "speed",
+      "vehicle",
+      "atmosphere"
+    ],
+    "text": "Static backgrounds kill short-form retention. Keep worlds alive with scrolling exterior night strips (jeepneyInterior.updateScroll), gentle swaying charms (mirror.userData.charm), rising steam puffs (propAnim steam on pandesal or coffee), spinning wheels (jeep.userData.wheels), and ndSkip atmospheric particles (rain, leaves, embers, dust, sparks).",
+    "engine_presets": [
+      "jeepneyInterior",
+      "makeParticles",
+      "propAnim"
+    ]
+  },
+  {
+    "id": "scene_ph_kanto_mystery",
+    "category": "scene_blueprints",
+    "title": "Midnight Barangay Kanto Arrival (Supernatural Mystery-Comedy)",
+    "tags": [
+      "filipino",
+      "jeepney",
+      "kanto",
+      "night",
+      "mystery",
+      "comedy",
+      "street",
+      "sari-sari"
+    ],
+    "text": "Stage: makeOutdoorStage('phKanto') + BIOME_LIGHTS.phNight. Hero prop: makeJeepney3D rolling into frame with headlights on, flipping signboard via jeep.setSignboard('WALANG BALIKAN!', '#9e1919', '#fff2b2'). Cast: phStudent (messyBangs) holding 'coin' prop with 'shock' expression. Particles: light 'dust' or 'rain'. Camera: low-angle wide push-in.",
+    "engine_presets": [
+      "phKanto",
+      "phNight",
+      "makeJeepney3D",
+      "phStudent",
+      "coin"
+    ]
+  },
+  {
+    "id": "scene_jeepney_cabin_twist",
+    "category": "scene_blueprints",
+    "title": "Moving Jeepney Cabin & Rearview Mirror Twist",
+    "tags": [
+      "filipino",
+      "jeepney",
+      "interior",
+      "mirror",
+      "twist",
+      "horror",
+      "supernatural"
+    ],
+    "text": "Stage: makeRoom({ preset: 'jeepneyInterior' }) with room.updateScroll(f, 1.2) and room.setAlert(true) on the twist beat. Cast: jeepDriver (bimpo towel, glowEyes on reveal) at front partition, phStudent or lola seated mid-cabin. Insert shot: close-up makeRearviewMirror3D flipping mirror.setReflection('normal' -> 'empty' -> 'eyes') with gentle charm sway.",
+    "engine_presets": [
+      "jeepneyInterior",
+      "makeRearviewMirror3D",
+      "jeepDriver",
+      "lola"
+    ]
+  },
+  {
+    "id": "scene_bridge_showdown",
+    "category": "scene_blueprints",
+    "title": "Misty Provincial Bridge Confrontation & Moral Scale",
+    "tags": [
+      "bridge",
+      "confrontation",
+      "scale",
+      "climax",
+      "supernatural",
+      "filipino",
+      "night"
+    ],
+    "text": "Stage: makeOutdoorStage('phBridge') + BIOME_LIGHTS.phNight. Center hero prop: makeBalanceScale3D grounded cleanly on the unobstructed deck. Cast: shadowGuard (hood + cyan rim + glowing amber eyes) facing phStudent across the scale. Camera: dramatic medium two-shot cutting to tight close-ups on the tipping scale pans.",
+    "engine_presets": [
+      "phBridge",
+      "phNight",
+      "makeBalanceScale3D",
+      "shadowGuard",
+      "phStudent"
+    ]
+  },
+  {
+    "id": "scene_mission_control_crisis",
+    "category": "scene_blueprints",
+    "title": "Bright Mission Control / Lab Engineering Crisis",
+    "tags": [
+      "space",
+      "science",
+      "nasa",
+      "lab",
+      "crisis",
+      "alert",
+      "engineers",
+      "explainer"
+    ],
+    "text": "Stage: makeRoom({ preset: 'missionControl' }) with BIOME_LIGHTS.lab switching to room.setAlert(true) + labAlert on failure. Props: triple-monitor makeConsole3D, 4-sided makeUnitBlock3D, and orbital cutaways with makeSatellite3D + makePlanet3D + makePlasmaBowShock3D. Cast: engA & engB with headsets, point/thinking -> panic/facepalm.",
+    "engine_presets": [
+      "missionControl",
+      "lab",
+      "labAlert",
+      "makeConsole3D",
+      "makeUnitBlock3D",
+      "makeSatellite3D"
+    ]
+  },
+  {
+    "id": "scene_cozy_morning_epilogue",
+    "category": "scene_blueprints",
+    "title": "Warm Morning Kitchen / Street Food Epilogue Reveal",
+    "tags": [
+      "epilogue",
+      "morning",
+      "kitchen",
+      "pandesal",
+      "coin",
+      "warm",
+      "wholesome",
+      "filipino"
+    ],
+    "text": "Stage: makeRoom({ preset: 'kitchen' }) or makeOutdoorStage('meadow') with warm daylight. Props: makePandesalBag3D with rising steam puffs, spinning makePesoCoin3D revealing the eerie 1968 back face, or makeStreetFoodCart3D + makeParkBench3D outdoors. Cast: lola holding 'pandesal' with 'proud' expression.",
+    "engine_presets": [
+      "kitchen",
+      "makePandesalBag3D",
+      "makePesoCoin3D",
+      "lola",
+      "makeStreetFoodCart3D"
+    ]
+  },
+  {
+    "id": "scene_office_breaking_news",
+    "category": "scene_blueprints",
+    "title": "Modern Office / Breaking News Satire Setup",
+    "tags": [
+      "office",
+      "news",
+      "satire",
+      "modern",
+      "comedy",
+      "explainer",
+      "workplace"
+    ],
+    "text": "Stage: makeRoom({ preset: 'office' }) with crown molding, side windows, rug, makeSofa3D, makeDeskChairSet3D, makeLaptop3D, makeTableLamp3D, and makeWallClock3D (or 'newsStudio' for broadcast satire). Cast: ceo, reporter, or office civA/civB with expressive empty-handed poses (adding props only if the script calls for them).",
+    "engine_presets": [
+      "office",
+      "newsStudio",
+      "makeSofa3D",
+      "makeLaptop3D",
+      "makeWallClock3D",
+      "makeTableLamp3D"
+    ]
+  },
+  {
+    "id": "story_paradox_analogy_twist",
+    "category": "story_structures",
+    "title": "Paradox Hook -> Everyday Analogy -> Ironic Twist (20-60s)",
+    "tags": [
+      "structure",
+      "script",
+      "hook",
+      "twist",
+      "viral",
+      "retention",
+      "story"
+    ],
+    "text": "Beat 1 (0-3s Hook): State a shocking paradox as plain fact with a big visual anchor. Beat 2 (3-12s Setting): Establish characters and stakes in a vivid 3D world. Beat 3 (12-22s Escalation): Show the mistake or mystery compounding. Beat 4 (22-35s Pivot): Translate the abstract idea into a concrete everyday analogy (highway sign, balance scale, ₱20 coin). Beat 5 (Final 5s Twist): Deliver an ironic payoff and visual button.",
+    "engine_presets": [
+      "makeBalanceScale3D",
+      "makeHighwaySign3D"
+    ]
+  },
+  {
+    "id": "story_filipino_urban_legend",
+    "category": "story_structures",
+    "title": "Filipino Supernatural Mystery-Comedy Arc (Tagalog / Taglish)",
+    "tags": [
+      "filipino",
+      "tagalog",
+      "taglish",
+      "supernatural",
+      "mystery",
+      "comedy",
+      "folklore",
+      "episode"
+    ],
+    "text": "Ground the supernatural in relatable Pinoy everyday routine (late-night commute, 'Bayad po!', sari-sari store, warm pandesal). Escalate with 3 escalating uncanny clues (signboard glitch -> empty rearview mirror -> 1968 coin), break tension with sharp Pinoy humor/deadpan reactions, and end on a cliffhanger or heartwarming twist. Pace Tagalog VO at ~3.0 words/s.",
+    "engine_presets": [
+      "phKanto",
+      "jeepneyInterior",
+      "phBridge",
+      "makeJeepney3D",
+      "makeRearviewMirror3D"
+    ]
+  },
+  {
+    "id": "story_five_lens_remix",
+    "category": "story_structures",
+    "title": "5-Lens Creative Remix Engine (Fresh Angles from Any Source)",
+    "tags": [
+      "remix",
+      "ideas",
+      "brainstorm",
+      "contrarian",
+      "playbook",
+      "data",
+      "story",
+      "angles"
+    ],
+    "text": "Never just summarize a topic or article—spin any source into 5 distinct video concepts: (1) Contrarian Take (challenge the obvious narrative), (2) Personal Story Hook (relatable first-person turning point), (3) Data / Evidence Angle (turn a jaw-dropping stat into a visual comparison), (4) Practical Playbook (fast 3-step visual how-to), and (5) What They Missed (the hidden second-order consequence nobody talks about).",
+    "engine_presets": [
+      "makeBalanceScale3D",
+      "makeUnitBlock3D"
+    ]
+  },
+  {
+    "id": "story_two_char_contrast",
+    "category": "story_structures",
+    "title": "Two-Character Contrast Comedy (Confident vs. Skeptic)",
+    "tags": [
+      "comedy",
+      "dialogue",
+      "characters",
+      "contrast",
+      "duo",
+      "banter"
+    ],
+    "text": "Pair an overconfident character (proud/smug expression, bold gestures) with a grounded skeptic (skeptical/deadpan/worried expression, crossed arms or skeptical shrug). Let the narrator set up the irony while the two characters only lip-sync on their punchy dialogue lines via speaker-split stems.",
+    "engine_presets": [
+      "romanFront",
+      "voice_cast.py"
+    ]
+  },
+  {
+    "id": "story_object_anchor_reveal",
+    "category": "story_structures",
+    "title": "Object-Anchor Mystery Reveal (Clue Planted in Shot 1)",
+    "tags": [
+      "foreshadowing",
+      "clue",
+      "prop",
+      "reveal",
+      "mystery",
+      "film"
+    ],
+    "text": "Plant a distinctive 3D object innocently in Shot 1 (a ₱20 coin, a wall clock stuck at 11:55, a blank jeepney signboard, a mislabeled unit block). Bring it back in the climax as a tight close-up insert that recontextualizes the entire story in one second.",
+    "engine_presets": [
+      "makePesoCoin3D",
+      "makeWallClock3D",
+      "makeJeepney3D",
+      "makeUnitBlock3D"
+    ]
+  },
+  {
+    "id": "style_playful_satire",
+    "category": "director_styles",
+    "title": "Director Grammar: Playful Deadpan Satire",
+    "tags": [
+      "director",
+      "style",
+      "satire",
+      "comedy",
+      "bright",
+      "snappy"
+    ],
+    "text": "Bright daylight or crisp studio interiors (lab, office, courtroom), snappy 2-3s cuts, punchy squash-and-stretch pops, deadpan facial holds before comedic SFX stings, and clean centered framing.",
+    "engine_presets": [
+      "office",
+      "courtroom",
+      "lab"
+    ]
+  },
+  {
+    "id": "style_ph_midnight_mystery",
+    "category": "director_styles",
+    "title": "Director Grammar: Filipino Midnight Mystery-Comedy",
+    "tags": [
+      "director",
+      "style",
+      "filipino",
+      "mystery",
+      "night",
+      "moody",
+      "comedy"
+    ],
+    "text": "Indigo-cyan night mist (phNight) contrasted with warm sodium-vapor pools and crimson alert flips, slow creeping push-ins broken by sudden comedic wide reactions, scrolling jeepney window streaks, and expressive Tagalog/Taglish VO (Puck/Kore).",
+    "engine_presets": [
+      "phNight",
+      "phKanto",
+      "jeepneyInterior",
+      "phBridge"
+    ]
+  },
+  {
+    "id": "style_historical_doc",
+    "category": "director_styles",
+    "title": "Director Grammar: High-Stakes Historical Documentary",
+    "tags": [
+      "director",
+      "style",
+      "history",
+      "documentary",
+      "dramatic",
+      "explainer"
+    ],
+    "text": "Alternating grand establishing vistas (space, launchpad, medieval, ocean) with intimate character reaction shots, clear visual analogies (makeBalanceScale3D, makeHighwaySign3D), authoritative narrator pacing (Charon/Kore), and dramatic musical swells at -6 dB.",
+    "engine_presets": [
+      "space",
+      "launchpad",
+      "medieval",
+      "missionControl"
+    ]
+  },
+  {
+    "id": "style_wholesome_folklore",
+    "category": "director_styles",
+    "title": "Director Grammar: Warm Slice-of-Life & Folklore",
+    "tags": [
+      "director",
+      "style",
+      "folklore",
+      "warm",
+      "wholesome",
+      "meadow",
+      "kitchen"
+    ],
+    "text": "Golden-hour lighting (meadow, kitchen, desert), gentle floating leaves or fireflies, smooth gliding cameras, cozy interior furnishings (sofa, table lamp, steaming pandesal), and warm conversational storytelling.",
+    "engine_presets": [
+      "meadow",
+      "kitchen",
+      "makePandesalBag3D",
+      "makeSofa3D",
+      "makeTableLamp3D"
+    ]
+  },
+  {
+    "id": "style_fast_mythbuster",
+    "category": "director_styles",
+    "title": "Director Grammar: Fast-Cut Myth-Buster / Explainer",
+    "tags": [
+      "director",
+      "style",
+      "explainer",
+      "myth",
+      "fast",
+      "educational",
+      "tiktok"
+    ],
+    "text": "Hook in under 2 seconds with a bold visual prop reveal, rapid alternating wide-to-insert cuts every 2.5 seconds, side-by-side visual proof props (makeUnitBlock3D, makeBalanceScale3D, makeLaptop3D), and crisp beat-synced SFX pops.",
+    "engine_presets": [
+      "lab",
+      "classroom",
+      "newsStudio",
+      "makeUnitBlock3D",
+      "makeLaptop3D"
+    ]
+  },
+  {
+    "id": "dir_motion_language_restraint",
+    "category": "directing_concepts",
+    "title": "Motion Language Lock, 0.3s Hold Discipline & Restraint",
+    "tags": [
+      "motion",
+      "easing",
+      "restraint",
+      "hold",
+      "hierarchy",
+      "pacing",
+      "rhythm"
+    ],
+    "text": "Lock ONE Tone-Energy preset from MOTION_PRESETS in engine/motion.js (playful, mystery, explainer, or hype) before animating so every shot shares the same easing family, base timing unit, and stagger rhythm. Separate motion into 3 tiers: Hero (1 focal move per frame), Support (secondary reaction), and Texture (ambient particles/drift). Keep at most ~1/3 of elements moving at once and enforce at least 9 frames (0.3s) of stillness after every key beat so reactions and reveals actually land.",
+    "engine_presets": [
+      "MOTION_PRESETS",
+      "inHold",
+      "followThrough"
+    ]
+  },
+  {
+    "id": "dir_916_safe_area",
+    "category": "directing_concepts",
+    "title": "9:16 TikTok / Reels / Shorts Safe-Area Framing",
+    "tags": [
+      "framing",
+      "composition",
+      "safe-area",
+      "vertical",
+      "9:16",
+      "tiktok",
+      "shorts",
+      "reels"
+    ],
+    "text": "Keep character eyes, faces, lip-synced mouths, and hero props inside the central vertical safe zone: leave ~12% clear at the top (status bar/search), ~18% clear on the right edge (like/comment/share buttons), and ~22% clear at the bottom (caption/handle bar and optional subtitles). On camera push-in dollies, confirm stationary foreground characters remain fully inside the final frame's safe margins.",
+    "engine_presets": [
+      "clampFrustum",
+      "camFromKeys"
+    ]
+  },
+  {
+    "id": "dir_arcs_stagger_beatsync",
+    "category": "directing_concepts",
+    "title": "Curved Arcs, Staggered Reveals & Beat-Grid Quantization",
+    "tags": [
+      "arcs",
+      "stagger",
+      "beat-sync",
+      "easing",
+      "cubic-bezier",
+      "timing",
+      "follow-through"
+    ],
+    "text": "Reserve linear motion strictly for infinite loops (wheels, scrolling backgrounds). Use cubic-bezier action curves (M.enter, M.exit, M.move, M.overshoot), move flying or popping props along parabolic arcs via arcLerp3, stagger grouped prop reveals via stagger() (2-3 frames per item, capped at ~0.6s total), add delayed secondary bounce with followThrough(), and snap cuts/kicks to the music pulse with quantizeBeat(f, bpm).",
+    "engine_presets": [
+      "M.enter",
+      "M.overshoot",
+      "arcLerp3",
+      "stagger",
+      "quantizeBeat"
+    ]
+  },
+  {
+    "id": "story_single_spine_one_metaphor",
+    "category": "story_structures",
+    "title": "Single-Spine Core Idea & One-Metaphor Rule",
+    "tags": [
+      "script",
+      "story",
+      "explainer",
+      "analogy",
+      "metaphor",
+      "pacing",
+      "stakes"
+    ],
+    "text": "Before scripting, lock ONE core takeaway sentence—cut every beat that does not serve it. Earn the 'how' with stakes first (show what the problem costs before explaining the mechanism). Pick exactly ONE everyday viewer-world analogy and carry it consistently across the entire short instead of switching metaphors mid-video. Pace briskly through Problem/Stakes, slow down on the Reveal/Mechanism, and hold the final payoff.",
+    "engine_presets": [
+      "makeBalanceScale3D",
+      "makeUnitBlock3D",
+      "makePesoCoin3D"
+    ]
+  }
+]
